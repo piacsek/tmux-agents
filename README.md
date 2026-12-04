@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="LOGO.png" alt="tmux-agents: all your Claude Code sessions, right in tmux" width="800">
-</p>
-
-# tmux-agents
+# tmux-agents - DEPRECATED -> A better experience is available on https://github.com/piacsek/harbour
 
 A tmux popup listing the Claude Code sessions in the current server, what each
 is doing, and a jump to its pane. Also a status-line segment and a blocked-alert
